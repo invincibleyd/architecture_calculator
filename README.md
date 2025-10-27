@@ -19,3 +19,5 @@
 **Notes**
 - This app uses Tkinter (standard library). No external packages required.
 - The concrete mix module implements a simplified IS-based helper (educational).
+- It is an Architectural Calculation Suite.
+
